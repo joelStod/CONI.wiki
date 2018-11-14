@@ -1,4 +1,4 @@
-Welcome to the Colorado Collaborative neuroimaging workgroup!
+Welcome to the CO collaborative NeuroImaging workgroup!
 
 Here we will post on different topics to keep current on analysis. 
 We will be updating building out this page as time goes one. Please contribute!
