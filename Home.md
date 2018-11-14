@@ -6,7 +6,7 @@ We will be updating building out this page as time goes one. Please contribute!
 Data processing
 * Acquisition
 * Preprocessing
-* Quality Control
+* [Quality Control (MRIQC)](https://github.com/joelStod/CONI/commit/48ea89c30bbc2d0ab1a72c020e00ac313929af20)
 
 Hypothesis testing
 * GLM Based
