@@ -5,7 +5,7 @@ We will be updating building out this page as time goes one. Please contribute!
 
 Data processing
 * Acquisition
-* Preprocessing
+* [Preprocessing](https://github.com/joelStod/CONI/blob/master/AFNI_preprocessing_111618.pdf)
 * [Quality Control (MRIQC)](https://github.com/joelStod/CONI/commit/48ea89c30bbc2d0ab1a72c020e00ac313929af20)
 
 Hypothesis testing
